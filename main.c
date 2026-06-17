@@ -51,7 +51,7 @@ unsigned int sorteia_atributos(int min, int max) {
 }
 
 void fimJogo() {
-    printf("!========== Marvel-2025 ==========!\n\n");
+    printf("!========== Marvel-2026 ==========!\n\n");
 }
 
 void inicioJogo() {
@@ -75,7 +75,6 @@ void listaHabilidades() {
 }
 
 void resultado(bool result) {
-    //LIMPAR_TELA();
     if(result) {
         printf("\nVocê ganhou !!!\n");
     }else {
@@ -255,7 +254,7 @@ void jogo(Boss *bot, Jogador *player) {
     }
 }
 
-void tutorial(char nome[]) {
+void tutorial(char *nome) {
     printf("\n!========== Derrote o %s para vencer o jogo! ==========!\n\n", nome);
     printf("Clique \'Enter\' para continuar! ");
     getchar();
